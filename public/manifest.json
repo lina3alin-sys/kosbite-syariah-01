@@ -1,0 +1,16 @@
+{
+  "name": "KosBite Syariah - Katering Mahasiswa Seturan & UII",
+  "short_name": "KosBite Syariah",
+  "description": "Katering Harian Halal, Hangat, dan Jujur Porsinya untuk Mahasiswa Indekos Seturan & FBE UII Yogyakarta.",
+  "start_url": "/",
+  "display": "standalone",
+  "background_color": "#ffffff",
+  "theme_color": "#059669",
+  "icons": [
+    {
+      "src": "https://cdn-icons-png.flaticon.com/512/3480/3480618.png",
+      "sizes": "512x512",
+      "type": "image/png"
+    }
+  ]
+}
